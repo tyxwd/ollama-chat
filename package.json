@@ -1,0 +1,27 @@
+{
+  "name": "ollama-chat",
+  "version": "1.0.0",
+  "description": "Vue3 Ollama chat frontend",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "highlight.js": "^11.11.1",
+    "markdown-it": "^14.1.1",
+    "vue": "^3.5.31"
+  },
+  "devDependencies": {
+    "@types/markdown-it": "^14.1.2",
+    "@vitejs/plugin-vue": "^5.2.4",
+    "typescript": "^6.0.2",
+    "vite": "^5.4.19",
+    "vue-tsc": "^3.2.6"
+  }
+}
