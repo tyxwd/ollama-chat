@@ -1,0 +1,206 @@
+// Shared button look for sidebar and composer actions.
+.sidebar-primary-btn,
+.sidebar-secondary-btn,
+.composer-primary-btn,
+.composer-secondary-btn,
+.ghost-btn,
+select {
+  border-radius: 12px;
+  border: 1px solid transparent;
+  height: 34px;
+  padding: 0 11px;
+  font-size: 13px;
+  cursor: pointer;
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease,
+    background 0.18s ease;
+}
+
+.sidebar-primary-btn,
+.sidebar-secondary-btn,
+.composer-primary-btn,
+.composer-secondary-btn,
+.ghost-btn {
+  &:hover {
+    transform: translateY(-1px);
+  }
+
+  &:disabled {
+    opacity: 0.55;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+  }
+}
+
+.sidebar-primary-btn {
+  background: linear-gradient(135deg, var(--brand), var(--brand-soft));
+  color: #fff;
+  box-shadow: 0 12px 24px rgba(25, 79, 99, 0.22);
+}
+
+.sidebar-secondary-btn,
+.ghost-btn,
+.composer-secondary-btn {
+  background: rgba(255, 255, 255, 0.72);
+  border-color: rgba(100, 79, 58, 0.18);
+  color: var(--text);
+}
+
+select {
+  border: 1px solid rgba(100, 79, 58, 0.18);
+  background: rgba(255, 255, 255, 0.84);
+  min-width: 170px;
+
+  &:focus {
+    outline: 2px solid rgba(25, 79, 99, 0.14);
+    outline-offset: 1px;
+  }
+}
+
+.delete-btn {
+  border: none;
+  background: transparent;
+  color: var(--danger);
+  padding: 0;
+  cursor: pointer;
+  font-size: 12px;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.message-row {
+  display: grid;
+  grid-template-columns: 36px 1fr;
+  gap: 8px;
+
+  &.assistant .avatar {
+    background: linear-gradient(135deg, rgba(25, 79, 99, 0.18), rgba(75, 138, 166, 0.22));
+    border-color: rgba(25, 79, 99, 0.22);
+  }
+
+  &.user .bubble {
+    background: linear-gradient(180deg, rgba(243, 250, 255, 0.95), rgba(245, 250, 247, 0.92));
+  }
+}
+
+.avatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-weight: 700;
+  font-size: 12px;
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(100, 79, 58, 0.15);
+}
+
+.bubble {
+  padding: 10px 12px;
+  border-radius: 14px;
+  border: 1px solid rgba(100, 79, 58, 0.14);
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: 0 8px 22px rgba(34, 24, 15, 0.04);
+}
+
+.plain-text {
+  margin: 0;
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: inherit;
+  line-height: 1.45;
+}
+
+.md-body {
+  :first-child {
+    margin-top: 0;
+  }
+
+  :last-child {
+    margin-bottom: 0;
+  }
+
+  pre {
+    border-radius: 14px;
+    overflow: auto;
+    padding: 14px;
+  }
+
+  code {
+    font-family: "IBM Plex Mono", Consolas, monospace;
+  }
+
+  :is(h1, h2, h3, h4) {
+    line-height: 1.2;
+    margin: 0.3em 0;
+  }
+
+  p,
+  ul,
+  ol,
+  blockquote {
+    line-height: 1.5;
+    margin: 0.35em 0;
+  }
+
+  blockquote {
+    margin-left: 0;
+    margin-right: 0;
+    padding: 12px 14px;
+    border-left: 4px solid rgba(25, 79, 99, 0.28);
+    background: rgba(25, 79, 99, 0.04);
+    border-radius: 0 12px 12px 0;
+  }
+}
+
+.chat-input-wrap {
+  border-top: 1px solid var(--border);
+  padding: 12px;
+  display: grid;
+  grid-template-rows: var(--composer-textarea-height) var(--composer-actions-height);
+  height: var(--composer-height);
+  min-height: var(--composer-height);
+  max-height: var(--composer-height);
+  gap: 10px;
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.22), rgba(255, 255, 255, 0.48));
+  flex-shrink: 0;
+  overflow: hidden;
+}
+
+.chat-input {
+  width: 100%;
+  resize: none;
+  height: var(--composer-textarea-height);
+  min-height: var(--composer-textarea-height);
+  max-height: var(--composer-textarea-height);
+  border-radius: 18px;
+  border: 1px solid rgba(100, 79, 58, 0.18);
+  padding: 14px 16px;
+  background: rgba(255, 255, 255, 0.88);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  line-height: 1.4;
+
+  &:focus {
+    outline: 2px solid rgba(25, 79, 99, 0.14);
+    outline-offset: 1px;
+  }
+}
+
+.input-actions {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px;
+  height: var(--composer-actions-height);
+}
+
+.composer-primary-btn {
+  background: linear-gradient(135deg, #1a5b73, #3f88a8);
+  color: #fff;
+  min-width: 100px;
+  box-shadow: 0 14px 28px rgba(25, 79, 99, 0.22);
+}
+
+.composer-secondary-btn {
+  min-width: 100px;
+}
